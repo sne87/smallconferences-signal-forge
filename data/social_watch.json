@@ -1,19 +1,16 @@
 {
-  "generated_at": "2026-11-30T11:53:54+00:00",
+  "generated_at": "2026-12-01T02:37:30+00:00",
   "source": "public web-indexed social URLs only",
   "social_queries_attempted": 6,
-  "indexed_social_urls_returned": 60,
+  "indexed_social_urls_returned": 57,
   "public_posts_retained": 0,
-  "rejected_social_index_hits": 60,
-  "errors": [
-    "smerf-venue-undecided (google): HTTPError: HTTP Error 429: Too Many Requests",
-    "smerf-education (google): HTTPError: HTTP Error 429: Too Many Requests"
-  ],
+  "rejected_social_index_hits": 57,
+  "errors": [],
   "notices": [
     "Public posts may be omitted by search-engine indexes. No API login or private group access is used.",
     "Public post or commenter is not automatically an employee, buyer or event-planning decision maker.",
     "A committee planning the conference program is different from selecting hotels or hiring a planner."
   ],
   "items": [],
-  "latest_external_reconciliation": "2026-11-30T02:01:44+00:00"
+  "latest_external_reconciliation": "2026-11-30T11:53:54+00:00"
 }
