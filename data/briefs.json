@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:24:07+00:00",
+  "generated_at": "2026-12-07T01:56:44+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -271,7 +271,7 @@
     {
       "key": "council of academic programs in communication sciences and disorders",
       "name": "Council of Academic Programs in Communication Sciences and Disorders",
-      "fingerprint": "9806aebf2e4201efea76",
+      "fingerprint": "d7104f741ce124b7b0e6",
       "first_detected": "2026-11-06",
       "source_count": 3,
       "independent_publishers": 2,
@@ -302,7 +302,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "2025-02-09 to 2025-02-11",
           "note": "CAPCSD board minutes for February 9–11, 2025 say the board discussed future conference financial implications, revenue-generation and cost-reduction strategies, including evaluating tier-one and tier-two cities.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": []
         }
       ],
@@ -345,7 +345,7 @@
       },
       "evidence_digest": "pancy) + 16.9% taxes + $5 per night State of Georgia Hotel Motel fee = $307.77 per room, per night Rooms have (1) King bed or (2) Queens beds Registration Fees CAPCSD is subsidizing the 2027 annual conference and the registration fees are less than the actual per-person cost that CAPCSD pays. Early Bird Registration Rates available Tuesday, January 5, 2027 - Additional separate clue: ta is from the IRS. See an issue with the data? Contact Us Fiscal Year Ending June 2025 Extracted Financial Data Extracted Financial Data from Form 990 Revenue $1,930,497 Expenses $1,459,664 Net Income $470,833 Net Assets $2,920,917 Notable Sources of Revenue Percent of Total Revenue Contributions $5,000 0.3% Program Services $1,855,287 96.1% Investment Inco",
       "ai_summary": "CONFIRMED FACTS (saved evidence): CAPCSD's 2027 conference page identifies an Atlanta host hotel and says association subsidies make registration fees lower than actual per-attendee costs: https://www.capcsd.org/annual-conference/ . The FY2025 nonprofit filing lists $1,930,497 in ORGANIZATIONAL revenue, not conference budget: https://projects.propublica.org/nonprofits/organizations/630784938 . February 9–11, 2025 board minutes describe conference revenue, cost reduction and evaluating different city tiers: https://www.capcsd.org/assets/pdf/February%2B2025%2BBOD%2BMeeting%2BMinutes . RESEARCH CLUES: Documented subsidy and cost discussions give Robert a specific potential retrospective F&B, AV, lodging and city-tier comparison, provided the board still seeks savings. COUNTEREVIDENCE: The 2027 host hotel is already identified; do not pitch 2027 primary hotel sourcing as open. The board discussion is from 2025, and no outside-adviser invitation or current RFP is evidenced. OPEN QUALIFICATION QUESTIONS: What are the 2028/2029 venue-selection dates and signed-contract status? Who holds budget/contract authority, which internal staff or incumbent sourcing firm handles planning, and would a fee-paid outside review be accepted? Obtain actual event expenses, room nights, catering and AV commitments; verify two recent attendance cycles, meeting complexity and a discrete scope Robert could handle alone. Current event savings and a viable paid assignment are unverified. Research only.",
-      "ai_status": "chatgpt_scheduled",
+      "ai_status": "stale_source_change_recheck_required",
       "ai_source": "ChatGPT scheduled, source-limited synthesis",
       "ai_reviewed_at": "2026-11-09",
       "next_verification_questions": [
@@ -357,12 +357,13 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
+      "ai_source_fingerprint": "9806aebf2e4201efea76"
     },
     {
       "key": "association of local government auditors",
       "name": "Association of Local Government Auditors",
-      "fingerprint": "1dd68437b3913a518492",
+      "fingerprint": "8e352b139a100f994f6e",
       "first_detected": "2026-11-06",
       "source_count": 3,
       "independent_publishers": 2,
@@ -382,7 +383,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "2026-02",
           "note": "ALGA's board approves conference sites three years ahead. As of February 2026, 2026 Cleveland, 2027 Denver and 2028 St. Louis were selected; 2029 status was not established by this source.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": [
             "2026–2028 host cities already approved"
           ]
@@ -393,7 +394,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "",
           "note": "ALGA advertises the May 2–5, 2027 hybrid annual conference in Denver, which draws hundreds in person and online.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": [
             "2027 host city already announced"
           ]
@@ -451,7 +452,8 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
+      "ai_source_fingerprint": "1dd68437b3913a518492"
     },
     {
       "key": "online news association",
@@ -596,7 +598,7 @@
     {
       "key": "new york state association of professional land surveyors",
       "name": "New York State Association of Professional Land Surveyors",
-      "fingerprint": "be6fdff46a21bc42348c",
+      "fingerprint": "7a4829ed6f2a5a0d8e8f",
       "first_detected": "2026-11-06",
       "source_count": 2,
       "independent_publishers": 1,
@@ -607,7 +609,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "",
           "note": "The committee also reviewed proposals from Turning Stone and Resorts World Catskills for the 2029 conference.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": []
         },
         {
@@ -616,7 +618,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "",
           "note": "The NYSAPLS executive board reviewed its financial position in July 2026, noting declining revenue from educational programs and rising expenses, while discussing future annual conference locations.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": []
         }
       ],
@@ -656,7 +658,7 @@
       },
       "evidence_digest": "The committee also reviewed proposals from Turning Stone and Resorts World Catskills for the 2029 conference. Additional separate clue: The NYSAPLS executive board reviewed its financial position in July 2026, noting declining revenue from educational programs and rising expenses, while discussing future annual conference locations.",
       "ai_summary": "A September 2026 research snapshot says the conference committee reviewed 2029 hotel proposals from Turning Stone and Resorts World Catskills, and a July board update discusses revenue and expense pressure. This is a concrete venue-evaluation and cost-management signal, but proposal review may mean the association has already entered formal sourcing or negotiations. The saved pages were not revalidated in the most recent automated scan, so neither proposal status nor an open advisor opportunity is established today. Research should establish whether a 2029 selection or vendor agreement has been executed, who chairs the selection process, whether independent negotiation support could be added without interfering with existing bids, and whether event economics and Robert’s solo capacity make the engagement viable.",
-      "ai_status": "chatgpt_manual_review_2026-11-08",
+      "ai_status": "stale_source_change_recheck_required",
       "ai_source": "ChatGPT source-constrained synthesis, manually saved through connected GitHub; not independently verified",
       "ai_reviewed_at": "2026-11-08",
       "next_verification_questions": [
@@ -668,12 +670,13 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
+      "ai_source_fingerprint": "be6fdff46a21bc42348c"
     },
     {
       "key": "arkansas education association",
       "name": "Arkansas Education Association",
-      "fingerprint": "9e5a51178e1ed9a54936",
+      "fingerprint": "d3d99b623d817b8bacd6",
       "first_detected": "2026-11-06",
       "source_count": 2,
       "independent_publishers": 1,
@@ -684,7 +687,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "",
           "note": "The Conference is currently being shifted to Summer 2027.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": []
         },
         {
@@ -693,7 +696,7 @@
           "source": "Official association page (research snapshot)",
           "reported_date": "",
           "note": "The Arkansas Education Association announced hiring Renee Johnson as executive director in February 2026, overseeing organizational strategy, operations, and program development.",
-          "freshness_warning": "NOT RECHECKED LIVE: saved public-source research baseline from 2026-11-06",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": []
         }
       ],
@@ -745,7 +748,8 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
+      "ai_source_fingerprint": "9e5a51178e1ed9a54936"
     },
     {
       "key": "north carolina association of municipal clerks",
