@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:56:44+00:00",
+  "generated_at": "2026-12-07T11:46:23+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -357,8 +357,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "9806aebf2e4201efea76"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "association of local government auditors",
@@ -452,8 +451,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "1dd68437b3913a518492"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "online news association",
@@ -670,8 +668,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "be6fdff46a21bc42348c"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "arkansas education association",
@@ -748,8 +745,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "9e5a51178e1ed9a54936"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "north carolina association of municipal clerks",
