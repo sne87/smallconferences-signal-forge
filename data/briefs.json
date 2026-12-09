@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:53:33+00:00",
+  "generated_at": "2026-12-09T12:59:37+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -745,8 +745,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "7220a0da2d6a270fe581"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "north carolina association of municipal clerks",
@@ -1056,8 +1055,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "a416e9545085fd3f03bb"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "archivists for congregations of women religious",
@@ -1119,8 +1117,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "f1594239dd5fb24317e4"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "catholic media association",
@@ -1182,8 +1179,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "dfe0d43865a585e11a21"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "mid south educational research association",
@@ -1401,8 +1397,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "b3251272c4f20c502cc3"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "oregon prima chapter",
@@ -1470,8 +1465,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "176477e8683d549e1c81"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "southern association for college admission counseling",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:51:30+00:00",
+  "generated_at": "2026-12-09T12:57:47+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -554,9 +554,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [
-        "early-decision: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -933,16 +931,6 @@
             "decision-role"
           ],
           "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "decision-path",
-          "query_year": null,
-          "title": "Harvard Museums of Science & Culture honored by the New England Museum Association - Harvard Gazette",
-          "summary": "Harvard Museums of Science & Culture honored by the New England Museum Association Harvard Gazette",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWNQdkxDZXdhSUlRTlRzRENEX01iczZWU0pBVmFtZUpoV1ozVDIxWHc3R3dwZkdseHo5TkZGXzU1UUdoZjh4bmFxdThDdFc0RkVIcjYwS1pJa05HaUs5eGp6Tm43LThYSGVuMWsyeDNBQTdGLXozYjdyNlQ4MnFiSHNTMUJjb05TcXVVRldkdm1CdWc3X1FjcWhOTlBvb2FrS010b3ozV0VMMnJuSEQweWdDTnc2bjBMc0ZXaTNNOS1SVS1EejJpeA?oc=5",
-          "index_date": "2025-12-09",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
         }
       ],
       "checks": [],
@@ -1054,16 +1042,6 @@
           "index_date": "2024-03-26",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "decision-path",
-          "query_year": null,
-          "title": "Association of African American Museums and the Howard University School of Business Establish a New Advanced Executive Training Partnership - The Dig at Howard University",
-          "summary": "Association of African American Museums and the Howard University School of Business Establish a New Advanced Executive Training Partnership The Dig at Howard University",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVZYaTFsdWotdW5sZVhTdlFtbEY1Q0pRQWg1R1lJczgzQUlvQ2F3TWNCUGZlRXFjU1ZWbXBJei1aSDZWTFY3eEsyQW05cm9GTzVvRXlTYThtNHpYamt0azRFNFQ4TU1oaGxHWUp3VUFZdzRicFRLYjRuaF9ZLU85WTNoUGUyTUZfdU5VS1pjaGNnVUZjMENicW9UUTFBSDg0YzAwaV94M2RVWnQ3RjhqZXVQUTl3WDRMTFlRWWVIQy1DaHhEcmdvYlBLOWJLQi16?oc=5",
-          "index_date": "2022-04-21",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
         }
       ],
       "checks": [],
@@ -1168,7 +1146,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "decision-path: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
