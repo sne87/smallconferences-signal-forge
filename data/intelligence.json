@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T12:48:01+00:00",
+  "generated_at": "2026-12-09T00:51:30+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -554,7 +554,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -710,16 +712,6 @@
           "index_date": "2026-02-04",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
-          "title": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations - visitlakecharles.org",
-          "summary": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations visitlakecharles.org",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNam0zSWNiWEpPNlNyaHEzSEFtRzU2aDlWRmFDT3N3MFRPOUNPZXZDd0l2VnVycThVTXhycGpBZUsweEpSSGo4NW9mRHlwNUpoWWJFcjhtUTA0dFFpaG1yQlU4cmJ0aFdpU3dpVE1ic25GNWlhdTBTTlEtX0haa21uZ2U1T2hyNEx4dGhpeXJrVy00OThRblNTQzJWeWF1QnNrdjBTQzJFdXhINGpUdTBJalQ4Q2dCYzNtZ3h0Y0lldXFJa0E?oc=5",
-          "index_date": "2026-01-23",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
         }
       ],
       "checks": [],
@@ -808,7 +800,18 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/743242650.json",
         "caveat": "Revenue found on exact name match, but confirm EIN against original organization website or filing."
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "incumbent-planner",
+          "query_year": null,
+          "title": "Terri Bradshaw is new Kentucky Association for Economic Development president - The Lane Report",
+          "summary": "Terri Bradshaw is new Kentucky Association for Economic Development president The Lane Report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHc1RE1xeXlmenNIWE1QemdORXBGRlV2NVhaQ0tud0dfSDZTWU11Rk9VUHZFblc3S3l2NU5sRXhfeUxldEk4aDh4SkJ2ZHpUZG96YlhmZkw5bmRzTlllU2FmNW03SjNBSGdBWkxCUVlqNURhb2J6Z3h4bzlBU1RWaGNuT3NaOUdmLVNhWHMzaDF6VjZhQm5mcU45U3Q1amh3bGFKWTJaZ0hjUkxFeFJIMlZJNm9taHRpV210YQ?oc=5",
+          "index_date": "2024-06-06",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -831,7 +834,18 @@
         "caveat": "Found 0 exact name-and-state matches on first search page. Verify correct legal entity and EIN manually.",
         "search_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Georgia%20Economic%20Developers%20Association&state%5Bid%5D=GA"
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "upcoming-event",
+          "query_year": 2027,
+          "title": "Chafin named chair of Georgia Economic Developers Association - Bryan County News",
+          "summary": "Chafin named chair of Georgia Economic Developers Association Bryan County News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGU2MkpCLUZHaFV1YTRxTy12VGMwMXRnVkJjVVhWbnh6U2lHeUx6SWFaV05nWXlvQ1kxSUhaTFczb3R0QlJkQ19yQnRFQk1malFtQmtxaU5lcFM1VmQ1djVBZWtFa1JqNEdRcF9tSVVFb0tFMURKVWZYUnRIbE9mVEFFYWtKazNHOFFubnMyR0VrOXVuSTQ4d1lmTWViNDJ0SVV1TXBoR3pXbGdzbFNz?oc=5",
+          "index_date": "2018-06-05",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -899,12 +913,12 @@
       },
       "sources": [
         {
-          "category": "decision-path",
-          "query_year": null,
-          "title": "Harvard Museums of Science & Culture honored by the New England Museum Association - Harvard Gazette",
-          "summary": "Harvard Museums of Science & Culture honored by the New England Museum Association Harvard Gazette",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWNQdkxDZXdhSUlRTlRzRENEX01iczZWU0pBVmFtZUpoV1ozVDIxWHc3R3dwZkdseHo5TkZGXzU1UUdoZjh4bmFxdThDdFc0RkVIcjYwS1pJa05HaUs5eGp6Tm43LThYSGVuMWsyeDNBQTdGLXozYjdyNlQ4MnFiSHNTMUJjb05TcXVVRldkdm1CdWc3X1FjcWhOTlBvb2FrS010b3ozV0VMMnJuSEQweWdDTnc2bjBMc0ZXaTNNOS1SVS1EejJpeA?oc=5",
-          "index_date": "2025-12-09",
+          "category": "event-history",
+          "query_year": 2025,
+          "title": "New England Museum Association honors Yerdon - Seacoastonline.com",
+          "summary": "New England Museum Association honors Yerdon Seacoastonline.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcldaeDZoRHRRTlNQVmpYcGdUTWlJS093V2lwTXVOemxZLUM1N21qVGtVejBVYnBid3cxcHdOMEM3M0NXTDRjTlE0TjBZSGZiakpleHpjT1RhUGY0bzVzZk92ektiRkR2RzkyamZ0WVNfMjFSa2szZHBGMjhITnVoY1FrWnBwSVVUZ3ZldU9RMHVubUstTkdTN0tOazBQbmlOcUE2Z2ZkbjhnZjND?oc=5",
+          "index_date": "2018-11-27",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
@@ -919,10 +933,22 @@
             "decision-role"
           ],
           "date_warning": "Original source date and event date unverified."
+        },
+        {
+          "category": "decision-path",
+          "query_year": null,
+          "title": "Harvard Museums of Science & Culture honored by the New England Museum Association - Harvard Gazette",
+          "summary": "Harvard Museums of Science & Culture honored by the New England Museum Association Harvard Gazette",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWNQdkxDZXdhSUlRTlRzRENEX01iczZWU0pBVmFtZUpoV1ozVDIxWHc3R3dwZkdseHo5TkZGXzU1UUdoZjh4bmFxdThDdFc0RkVIcjYwS1pJa05HaUs5eGp6Tm43LThYSGVuMWsyeDNBQTdGLXozYjdyNlQ4MnFiSHNTMUJjb05TcXVVRldkdm1CdWc3X1FjcWhOTlBvb2FrS010b3ozV0VMMnJuSEQweWdDTnc2bjBMc0ZXaTNNOS1SVS1EejJpeA?oc=5",
+          "index_date": "2025-12-09",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
         }
       ],
       "checks": [],
-      "historical_years": [],
+      "historical_years": [
+        2025
+      ],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
       "errors": [],
       "status": "investigation-only"
@@ -955,11 +981,11 @@
         },
         {
           "category": "event-history",
-          "query_year": 2025,
-          "title": "Customs House receives honors from Southeastern Museums Conference - Clarksville Now",
-          "summary": "Customs House receives honors from Southeastern Museums Conference Clarksville Now",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXhNajZYSU1qRjV5dWRKcF80ZWwtWWNsdlh0MWxHX2V6b19ZaFdiZ2FZWU9LZG1VUzZBRUhTMWRiR1BRbWw4cnBGQktUMjlwQUo0TVhLcmlnWTI1Q0N1NURqR1VPT0NUSk1NcXRfTlptZW0tVTczWnBfb0oyLW9lZHhGeHoyX3hfME53WWV0MG1CaEJWa3J6TlA2X1F3TjVJNUE?oc=5",
-          "index_date": "2025-10-10",
+          "query_year": 2026,
+          "title": "Customs House Museum receives Southeastern Museums Conference awards - Clarksville Now",
+          "summary": "Customs House Museum receives Southeastern Museums Conference awards Clarksville Now",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTlCWmtBbU9WX1c5Vi1tTWRCUjNjSkZrV0Y1YzJyWVkyWEZNWFV2Y0JfN1VyVi05NHNETjlnckpraWJzYUh1NG1CdjJUazFXc2ZRUXpnY2FKUE15NGhLOUFTZDRSSlRraWUtTGQ1WjE0S19BVjh0dy1UdTV0T1VSWFI2bHh4MlZUU0RfVC1uVGlvRjg4Mmw2ZWUtM29DRnpmeUxYdw?oc=5",
+          "index_date": "2026-09-16",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
@@ -970,6 +996,16 @@
           "summary": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference Clarksville Now",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFliZml6bXFmNGVmMUY0LVI1ZDZMSi03bjlTbDl0WXlFZ2VZdEc4WTZmdmZ1OTl2VmZUb3YzZG1ubXItdDZFdlZTLW9LWjdOYXB3VnlhYXhZWENBaFlmRDFnMGRDQkRiNVV1bUo3Ui1xX3pjRUs0VEpuVk5EZGdnZ3ZIMmFkS3RIY2I4Y0daS2JEVUlITWxPa3lqTHFtaDJXdnlSQ0FPXzF0ZkQ2NTBRbktCNGpXMlltWUtqUkdFeGs?oc=5",
           "index_date": "2026-09-26",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        },
+        {
+          "category": "venue-commitment",
+          "query_year": null,
+          "title": "2017 Southeastern Museums Conference - The National WWII Museum | New Orleans",
+          "summary": "2017 Southeastern Museums Conference The National WWII Museum | New Orleans",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFZQQjBET0MzbnJwVFkzWVNuZTlLTVFJVm9lelI4Z2ZYMjN1WkxFWnJGV1pmYTVHc1ZoazF1cGd4cnQ0eUxNOWV3OWtiVEZRT2lrSkxFcmRTU0RwZUlWZ25rTTVNVHZjMHpoMjlNbzNNcFlfc0RjdTRLc3hUU1ROamNGTVRodjVPX2hwYmN2dW9xVkxMS2hz?oc=5",
+          "index_date": "2017-09-14",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
@@ -1033,10 +1069,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "event-history: HTTPError",
-        "incumbent-planner: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1058,9 +1091,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "incumbent-planner: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1201,9 +1232,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "decision-path: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     }
   ]
