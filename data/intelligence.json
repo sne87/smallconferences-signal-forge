@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:57:47+00:00",
+  "generated_at": "2026-12-10T04:19:58+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -869,7 +869,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "decision-path: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -969,21 +971,11 @@
         },
         {
           "category": "event-history",
-          "query_year": 2026,
+          "query_year": 2025,
           "title": "Customs House Museum receives Southeastern Museums Conference awards - Clarksville Now",
           "summary": "Customs House Museum receives Southeastern Museums Conference awards Clarksville Now",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTlCWmtBbU9WX1c5Vi1tTWRCUjNjSkZrV0Y1YzJyWVkyWEZNWFV2Y0JfN1VyVi05NHNETjlnckpraWJzYUh1NG1CdjJUazFXc2ZRUXpnY2FKUE15NGhLOUFTZDRSSlRraWUtTGQ1WjE0S19BVjh0dy1UdTV0T1VSWFI2bHh4MlZUU0RfVC1uVGlvRjg4Mmw2ZWUtM29DRnpmeUxYdw?oc=5",
           "index_date": "2026-09-16",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "event-history",
-          "query_year": 2026,
-          "title": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference - Clarksville Now",
-          "summary": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference Clarksville Now",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFliZml6bXFmNGVmMUY0LVI1ZDZMSi03bjlTbDl0WXlFZ2VZdEc4WTZmdmZ1OTl2VmZUb3YzZG1ubXItdDZFdlZTLW9LWjdOYXB3VnlhYXhZWENBaFlmRDFnMGRDQkRiNVV1bUo3Ui1xX3pjRUs0VEpuVk5EZGdnZ3ZIMmFkS3RIY2I4Y0daS2JEVUlITWxPa3lqTHFtaDJXdnlSQ0FPXzF0ZkQ2NTBRbktCNGpXMlltWUtqUkdFeGs?oc=5",
-          "index_date": "2026-09-26",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
@@ -1010,7 +1002,6 @@
       ],
       "checks": [],
       "historical_years": [
-        2026,
         2025
       ],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
@@ -1047,7 +1038,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1069,7 +1062,10 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError",
+        "event-history: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1091,7 +1087,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1146,9 +1144,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "decision-path: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
