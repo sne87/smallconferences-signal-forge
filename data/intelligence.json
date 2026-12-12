@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:19:58+00:00",
+  "generated_at": "2026-12-12T04:21:21+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -700,18 +700,7 @@
         "caveat": "Found 0 exact name-and-state matches on first search page. Verify correct legal entity and EIN manually.",
         "search_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Louisiana%20Travel%20Association&state%5Bid%5D=LA"
       },
-      "sources": [
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
-          "title": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board - www.visitlakecharles.org",
-          "summary": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board www.visitlakecharles.org",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUl4OTh2VU1IR3J2X2pFZVA0eU5OY25YbWlWQWY3ZXM4enFTYkdEeTJYRXVWbWpfRG5CU2h1czVBam9wWG9BMTh0TnlERkVrYndXTzlleUVGVlpnalhhMldSc19SejJFRW90aHYyZExTTE1XZnp4cFRZaXdvdlBodF9jMXZHYmdEQjUxNG02ZG5Bb0VqUDhwcEZGbGRQZF9tMFlJdDVSYU1fSDQxdmtaRkI4SWRUM1BYN1c4?oc=5",
-          "index_date": "2026-02-04",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -869,9 +858,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "decision-path: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -913,16 +900,6 @@
       },
       "sources": [
         {
-          "category": "event-history",
-          "query_year": 2025,
-          "title": "New England Museum Association honors Yerdon - Seacoastonline.com",
-          "summary": "New England Museum Association honors Yerdon Seacoastonline.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcldaeDZoRHRRTlNQVmpYcGdUTWlJS093V2lwTXVOemxZLUM1N21qVGtVejBVYnBid3cxcHdOMEM3M0NXTDRjTlE0TjBZSGZiakpleHpjT1RhUGY0bzVzZk92ektiRkR2RzkyamZ0WVNfMjFSa2szZHBGMjhITnVoY1FrWnBwSVVUZ3ZldU9RMHVubUstTkdTN0tOazBQbmlOcUE2Z2ZkbjhnZjND?oc=5",
-          "index_date": "2018-11-27",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        },
-        {
           "category": "decision-path",
           "query_year": null,
           "title": "Dan Yaeger is new executive director of New England Museum Association - Wicked Local",
@@ -936,9 +913,7 @@
         }
       ],
       "checks": [],
-      "historical_years": [
-        2025
-      ],
+      "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
       "errors": [],
       "status": "investigation-only"
@@ -1038,9 +1013,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "upcoming-event: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1062,10 +1035,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "event-history: HTTPError",
-        "event-history: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1087,9 +1057,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "event-history: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {

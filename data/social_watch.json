@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T10:23:50+00:00",
+  "generated_at": "2026-12-12T04:20:07+00:00",
   "source": "public web-indexed social URLs only",
-  "social_queries_attempted": 6,
-  "indexed_social_urls_returned": 60,
+  "social_queries_attempted": 14,
+  "indexed_social_urls_returned": 136,
   "public_posts_retained": 0,
-  "rejected_social_index_hits": 60,
+  "rejected_social_index_hits": 136,
   "errors": [],
   "notices": [
     "Public posts may be omitted by search-engine indexes. No API login or private group access is used.",
@@ -12,5 +12,5 @@
     "A committee planning the conference program is different from selecting hotels or hiring a planner."
   ],
   "items": [],
-  "latest_external_reconciliation": "2026-12-10T19:54:06+00:00"
+  "latest_external_reconciliation": "2026-12-11T10:23:50+00:00"
 }
