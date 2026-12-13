@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:21:21+00:00",
+  "generated_at": "2026-12-13T08:45:00+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -858,7 +858,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -915,7 +917,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -998,22 +1002,13 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/311609577.json",
         "caveat": "Form 990 revenue is organization revenue, not conference spend."
       },
-      "sources": [
-        {
-          "category": "decision-path",
-          "query_year": null,
-          "title": "Association of African American Museums Names Vedet Coleman-Robinson President and CEO - Black Art In America™ Gallery & Gardens",
-          "summary": "Association of African American Museums Names Vedet Coleman-Robinson President and CEO Black Art In America™ Gallery & Gardens",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWlNX0FxNmpzWlgya1o0SDk4emt4T0dsLTJvQ3F5MVZOTmQ2anBkT2MzMWVLS24ya2h5bEV5Mmpmb3VWU2JEZjEyM3hEMXhmc3ZfT3FGT0xMd0FuWUp2NjdwRHQzWklZZlowVHFzT2loN3FveUdXZU0wNjRReHZBNnZBZjI3ejdpMHAxOXBEaGpJTVVCcHdRWXVaY3JIelZmMnREejdJRXJtdFFyR1VYemJ0UkJmdFVoYkR3SEIzZTJzWGJTSHNTeTdpOA?oc=5",
-          "index_date": "2024-03-26",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1035,7 +1030,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "incumbent-planner: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1079,7 +1076,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1112,7 +1111,10 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError",
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
