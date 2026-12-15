@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:51:07+00:00",
+  "generated_at": "2026-12-15T12:51:58+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -271,7 +271,7 @@
     {
       "key": "council of academic programs in communication sciences and disorders",
       "name": "Council of Academic Programs in Communication Sciences and Disorders",
-      "fingerprint": "6b226b77476c0fbf3f03",
+      "fingerprint": "19dd96185435cf88f6a0",
       "first_detected": "2026-11-06",
       "source_count": 3,
       "independent_publishers": 2,
@@ -288,20 +288,20 @@
           ]
         },
         {
-          "title": "Council of Academic Programs in Communication Sciences and Disorders | FY2025 $1.93M revenue verifies financial range",
-          "url": "https://projects.propublica.org/nonprofits/organizations/630784938",
-          "source": "Official association page (monitored)",
-          "reported_date": "FY2025",
-          "note": "ta is from the IRS. See an issue with the data? Contact Us Fiscal Year Ending June 2025 Extracted Financial Data Extracted Financial Data from Form 990 Revenue $1,930,497 Expenses $1,459,664 Net Income $470,833 Net Assets $2,920,917 Notable Sources of Revenue Percent of Total Revenue Contributions $5,000 0.3% Program Services $1,855,287 96.1% Investment Inco",
-          "freshness_warning": "Official source page fetched during this scan",
-          "commitment_flags": []
-        },
-        {
           "title": "Council of Academic Programs in Communication Sciences and Disorders | Board reviewed conference revenue and cost reduction, February 2025",
           "url": "https://www.capcsd.org/assets/pdf/February%2B2025%2BBOD%2BMeeting%2BMinutes",
           "source": "Official association page (research snapshot)",
           "reported_date": "2025-02-09 to 2025-02-11",
           "note": "CAPCSD board minutes for February 9–11, 2025 say the board discussed future conference financial implications, revenue-generation and cost-reduction strategies, including evaluating tier-one and tier-two cities.",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
+          "commitment_flags": []
+        },
+        {
+          "title": "Council of Academic Programs in Communication Sciences and Disorders | FY2025 $1.93M revenue verifies financial range",
+          "url": "https://projects.propublica.org/nonprofits/organizations/630784938",
+          "source": "Official association page (research snapshot)",
+          "reported_date": "FY2025",
+          "note": "FY2025 Form 990, EIN 63-0784938, reports $1,930,497 total revenue. ProPublica uses an older organizational name, requiring an exact EIN identity confirmation.",
           "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
           "commitment_flags": []
         }
@@ -343,7 +343,7 @@
         "status": "future_watch_or_skip",
         "warning": "Research gate only. Never automatically qualify or contact an organizer."
       },
-      "evidence_digest": " admin@capcsd.org so we can take action. Thank you for helping us keep our community safe. We look forward to seeing you in March in Atlanta. Registration Fees CAPCSD is subsidizing the 2027 annual conference and the registration fees are less than the actual per-person cost that CAPCSD pays. Early Bird Registration Rates available Tuesday, January 5, 2027 - Additional separate clue: ta is from the IRS. See an issue with the data? Contact Us Fiscal Year Ending June 2025 Extracted Financial Data Extracted Financial Data from Form 990 Revenue $1,930,497 Expenses $1,459,664 Net Income $470,833 Net Assets $2,920,917 Notable Sources of Revenue Percent of Total Revenue Contributions $5,000 0.3% Program Services $1,855,287 96.1% Investment Inco",
+      "evidence_digest": " admin@capcsd.org so we can take action. Thank you for helping us keep our community safe. We look forward to seeing you in March in Atlanta. Registration Fees CAPCSD is subsidizing the 2027 annual conference and the registration fees are less than the actual per-person cost that CAPCSD pays. Early Bird Registration Rates available Tuesday, January 5, 2027 - Additional separate clue: CAPCSD board minutes for February 9–11, 2025 say the board discussed future conference financial implications, revenue-generation and cost-reduction strategies, including evaluating tier-one and tier-two cities.",
       "ai_summary": "CONFIRMED FACTS (saved evidence): CAPCSD's 2027 conference page identifies an Atlanta host hotel and says association subsidies make registration fees lower than actual per-attendee costs: https://www.capcsd.org/annual-conference/ . The FY2025 nonprofit filing lists $1,930,497 in ORGANIZATIONAL revenue, not conference budget: https://projects.propublica.org/nonprofits/organizations/630784938 . February 9–11, 2025 board minutes describe conference revenue, cost reduction and evaluating different city tiers: https://www.capcsd.org/assets/pdf/February%2B2025%2BBOD%2BMeeting%2BMinutes . RESEARCH CLUES: Documented subsidy and cost discussions give Robert a specific potential retrospective F&B, AV, lodging and city-tier comparison, provided the board still seeks savings. COUNTEREVIDENCE: The 2027 host hotel is already identified; do not pitch 2027 primary hotel sourcing as open. The board discussion is from 2025, and no outside-adviser invitation or current RFP is evidenced. OPEN QUALIFICATION QUESTIONS: What are the 2028/2029 venue-selection dates and signed-contract status? Who holds budget/contract authority, which internal staff or incumbent sourcing firm handles planning, and would a fee-paid outside review be accepted? Obtain actual event expenses, room nights, catering and AV commitments; verify two recent attendance cycles, meeting complexity and a discrete scope Robert could handle alone. Current event savings and a viable paid assignment are unverified. Research only.",
       "ai_status": "stale_source_change_recheck_required",
       "ai_source": "ChatGPT scheduled, source-limited synthesis",
@@ -357,25 +357,17 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
+      "ai_source_fingerprint": "6b226b77476c0fbf3f03"
     },
     {
       "key": "association of local government auditors",
       "name": "Association of Local Government Auditors",
-      "fingerprint": "8e352b139a100f994f6e",
+      "fingerprint": "5fdc9dd4d22c1510d0f5",
       "first_detected": "2026-11-06",
       "source_count": 3,
       "independent_publishers": 2,
       "source_evidence": [
-        {
-          "title": "Association of Local Government Auditors | FY2025 $1.10M revenue supports financial fit",
-          "url": "https://projects.propublica.org/nonprofits/organizations/232539807",
-          "source": "Official association page (monitored)",
-          "reported_date": "FY2025",
-          "note": "a is from the IRS. See an issue with the data? Contact Us Fiscal Year Ending March 2025 Extracted Financial Data Extracted Financial Data from Form 990 Revenue $1,101,786 Expenses $991,908 Net Income $109,878 Net Assets $754,771 Notable Sources of Revenue Percent of Total Revenue Contributions $181,311 16.5% Program Services $882,700 80.1% Investment Income ",
-          "freshness_warning": "Official source page fetched during this scan",
-          "commitment_flags": []
-        },
         {
           "title": "Association of Local Government Auditors | Conference site votes three years ahead; 2029 cycle timing check",
           "url": "https://algaonline.org/page/LTCP_Site_Selection",
@@ -397,6 +389,15 @@
           "commitment_flags": [
             "2027 host city already announced"
           ]
+        },
+        {
+          "title": "Association of Local Government Auditors | FY2025 $1.10M revenue supports financial fit",
+          "url": "https://projects.propublica.org/nonprofits/organizations/232539807",
+          "source": "Official association page (research snapshot)",
+          "reported_date": "FY2025",
+          "note": "FY2025 Form 990, EIN 23-2539807: total revenue $1,101,786; independently audited FY2025 statements list $615,052 conference revenue and $454,130 conference expenses.",
+          "freshness_warning": "STALE RESEARCH ONLY: original page not rechecked since 2026-11-06",
+          "commitment_flags": []
         }
       ],
       "financial": {
@@ -437,7 +438,7 @@
         "status": "future_watch_or_skip",
         "warning": "Research gate only. Never automatically qualify or contact an organizer."
       },
-      "evidence_digest": "a is from the IRS. See an issue with the data? Contact Us Fiscal Year Ending March 2025 Extracted Financial Data Extracted Financial Data from Form 990 Revenue $1,101,786 Expenses $991,908 Net Income $109,878 Net Assets $754,771 Notable Sources of Revenue Percent of Total Revenue Contributions $181,311 16.5% Program Services $882,700 80.1% Investment Income  Additional separate clue: ALGA's board approves conference sites three years ahead. As of February 2026, 2026 Cleveland, 2027 Denver and 2028 St. Louis were selected; 2029 status was not established by this source.",
+      "evidence_digest": "ALGA's board approves conference sites three years ahead. As of February 2026, 2026 Cleveland, 2027 Denver and 2028 St. Louis were selected; 2029 status was not established by this source. Additional separate clue: ALGA advertises the May 2–5, 2027 hybrid annual conference in Denver, which draws hundreds in person and online.",
       "ai_summary": "CONFIRMED FACTS (saved evidence): ALGA's site-selection description says its board approves conference locations roughly three years ahead and, in the February 2026 research snapshot, 2026 Cleveland, 2027 Denver and 2028 St. Louis were already selected: https://algaonline.org/page/LTCP_Site_Selection . The conference page advertises a May 2–5, 2027 hybrid Denver event with hundreds of participants in person and online: https://algaonline.org/page/conference . FY2025 Form 990 extraction reports $1,101,786 in ORGANIZATIONAL revenue, not conference spending: https://projects.propublica.org/nonprofits/organizations/232539807 . RESEARCH CLUES: The three-year board process makes 2029 or later a logical cycle to investigate, with potentially meaningful hotel, AV and hybrid-meeting expenses. COUNTEREVIDENCE: The 2026–2028 host cities are already approved. Approval of a city does not establish whether hotel/vendor scopes remain negotiable. February source snapshots do not establish the current 2029 decision or contract status; ALGA's board and site-selection structure may already cover Robert's role. OPEN QUALIFICATION QUESTIONS: Has the 2029 site been voted on or contracted, and when is the next selection meeting? Who signs, who runs venue procurement, and is an incumbent planner or sourcing firm involved? Document actual annual conference room nights, attendance, hotel/F&B/AV and hybrid production costs rather than extrapolating Form 990 revenue. Is there a fee-paid independent audit or limited sourcing role feasible for Robert alone? No current open RFP or outside-planner demand verified; research only.",
       "ai_status": "stale_source_change_recheck_required",
       "ai_source": "ChatGPT scheduled, source-limited synthesis",
@@ -451,7 +452,8 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
+      "ai_source_fingerprint": "8e352b139a100f994f6e"
     },
     {
       "key": "online news association",

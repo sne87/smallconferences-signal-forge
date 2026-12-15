@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:45:00+00:00",
+  "generated_at": "2026-12-15T12:50:08+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -657,7 +657,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -700,11 +701,24 @@
         "caveat": "Found 0 exact name-and-state matches on first search page. Verify correct legal entity and EIN manually.",
         "search_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Louisiana%20Travel%20Association&state%5Bid%5D=LA"
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "upcoming-event",
+          "query_year": 2027,
+          "title": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board - www.visitlakecharles.org",
+          "summary": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board www.visitlakecharles.org",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUl4OTh2VU1IR3J2X2pFZVA0eU5OY25YbWlWQWY3ZXM4enFTYkdEeTJYRXVWbWpfRG5CU2h1czVBam9wWG9BMTh0TnlERkVrYndXTzlleUVGVlpnalhhMldSc19SejJFRW90aHYyZExTTE1XZnp4cFRZaXdvdlBodF9jMXZHYmdEQjUxNG02ZG5Bb0VqUDhwcEZGbGRQZF9tMFlJdDVSYU1fSDQxdmtaRkI4SWRUM1BYN1c4?oc=5",
+          "index_date": "2026-02-04",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -749,7 +763,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -802,7 +818,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -821,22 +839,13 @@
         "caveat": "Found 0 exact name-and-state matches on first search page. Verify correct legal entity and EIN manually.",
         "search_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Georgia%20Economic%20Developers%20Association&state%5Bid%5D=GA"
       },
-      "sources": [
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
-          "title": "Chafin named chair of Georgia Economic Developers Association - Bryan County News",
-          "summary": "Chafin named chair of Georgia Economic Developers Association Bryan County News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGU2MkpCLUZHaFV1YTRxTy12VGMwMXRnVkJjVVhWbnh6U2lHeUx6SWFaV05nWXlvQ1kxSUhaTFczb3R0QlJkQ19yQnRFQk1malFtQmtxaU5lcFM1VmQ1djVBZWtFa1JqNEdRcF9tSVVFb0tFMURKVWZYUnRIbE9mVEFFYWtKazNHOFFubnMyR0VrOXVuSTQ4d1lmTWViNDJ0SVV1TXBoR3pXbGdzbFNz?oc=5",
-          "index_date": "2018-06-05",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -859,7 +868,7 @@
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
       "errors": [
-        "upcoming-event: HTTPError"
+        "incumbent-planner: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -878,7 +887,18 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/931174536.json",
         "caveat": "Form 990 revenue is organization revenue, not conference spend."
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "decision-path",
+          "query_year": null,
+          "title": "Expanding Homeownership Opportunities in Oregon: How Housing Oregon and an NCRC Fellow Are Making an Impact - NCRC",
+          "summary": "Expanding Homeownership Opportunities in Oregon: How Housing Oregon and an NCRC Fellow Are Making an Impact NCRC",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdWEtckNCb2NLakpvaWVpamFtWVhabGtMSDBIdU5tenZ0Z2R6dnA5UFp4ZmUwMWJ1M0ZiYXZmU3lwT09NWVZXTFMwQ0pHRjFYaEcxalNCSnRiamFQelNETWJkZFVtRTR6S3A3WjI2YzhibEdLZ0JnNFRxMV9uQklIdlNwTC1mWi03b0Z1R0UwVHI5RDZZTi1ZaDh1c2o2ZnhVbENLaWg2U3NwWGlzYXRBM1RaNXVDa3gwaVU0RXkycEZEWXhlM1VZNXRSTGVpQQ?oc=5",
+          "index_date": "2026-12-14",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
@@ -917,9 +937,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "event-history: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -959,6 +977,26 @@
           "date_warning": "Original source date and event date unverified."
         },
         {
+          "category": "event-history",
+          "query_year": 2025,
+          "title": "Customs House Museum wins gold, silver, bronze awards at 2024 Southeastern Museums Conference - Clarksville Now",
+          "summary": "Customs House Museum wins gold, silver, bronze awards at 2024 Southeastern Museums Conference Clarksville Now",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc3RmRnVtcGhVX0JHcDBKZHB0T1lPTVhVa3R5M3BDQzlQUWp6NEEzYnVsYlV3UUtqWmVOQk4zbC1BUGRnNGhIdGFZMHVHVHY3aGRKdVVEeXl4YlFWbmR5Ym1jaGc0R2w2ZFlldGQ5RzVSZXJHUHFCS0d0ak9DRTRQM0FaWXVWZlZSTW50bE1VZkpwWHN5MDNpV0VIRzhPaFNxczEyUGpqTVBrY3Fwd3NpM0FnV3Zjb25fWG1WSi1GWEZFbTA?oc=5",
+          "index_date": "2024-10-07",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        },
+        {
+          "category": "event-history",
+          "query_year": 2026,
+          "title": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference - Clarksville Now",
+          "summary": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference Clarksville Now",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFliZml6bXFmNGVmMUY0LVI1ZDZMSi03bjlTbDl0WXlFZ2VZdEc4WTZmdmZ1OTl2VmZUb3YzZG1ubXItdDZFdlZTLW9LWjdOYXB3VnlhYXhZWENBaFlmRDFnMGRDQkRiNVV1bUo3Ui1xX3pjRUs0VEpuVk5EZGdnZ3ZIMmFkS3RIY2I4Y0daS2JEVUlITWxPa3lqTHFtaDJXdnlSQ0FPXzF0ZkQ2NTBRbktCNGpXMlltWUtqUkdFeGs?oc=5",
+          "index_date": "2026-09-26",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        },
+        {
           "category": "venue-commitment",
           "query_year": null,
           "title": "2017 Southeastern Museums Conference - The National WWII Museum | New Orleans",
@@ -981,6 +1019,7 @@
       ],
       "checks": [],
       "historical_years": [
+        2026,
         2025
       ],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
@@ -1006,9 +1045,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "upcoming-event: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1030,9 +1067,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "incumbent-planner: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1076,9 +1111,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [
-        "early-decision: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1111,10 +1144,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "event-history: HTTPError",
-        "upcoming-event: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {

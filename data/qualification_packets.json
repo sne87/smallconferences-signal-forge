@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:51:08.286154+00:00",
+  "generated_at": "2026-12-15T12:51:58.985634+00:00",
   "source": "Signal Forge indexed public sources and free ProPublica Nonprofit Explorer API",
   "qualified_count": 0,
   "packets": [
@@ -332,16 +332,6 @@
       },
       "evidence": [
         {
-          "url": "https://projects.propublica.org/nonprofits/organizations/232539807",
-          "title": "Association of Local Government Auditors | FY2025 $1.10M revenue supports financial fit",
-          "document_date": "FY2025",
-          "publication_date_verified": false,
-          "source": "Official association page (monitored)",
-          "window_stage": "watch_only",
-          "counterevidence": [],
-          "event_cycles": []
-        },
-        {
           "url": "https://algaonline.org/page/LTCP_Site_Selection",
           "title": "Association of Local Government Auditors | Conference site votes three years ahead; 2029 cycle timing check",
           "document_date": "2026-02",
@@ -372,6 +362,16 @@
               "multi_year_ambiguity": false
             }
           ]
+        },
+        {
+          "url": "https://projects.propublica.org/nonprofits/organizations/232539807",
+          "title": "Association of Local Government Auditors | FY2025 $1.10M revenue supports financial fit",
+          "document_date": "FY2025",
+          "publication_date_verified": false,
+          "source": "Official association page (research snapshot)",
+          "window_stage": "watch_only",
+          "counterevidence": [],
+          "event_cycles": []
         }
       ],
       "evidence_checks": {
@@ -447,19 +447,19 @@
           ]
         },
         {
-          "url": "https://projects.propublica.org/nonprofits/organizations/630784938",
-          "title": "Council of Academic Programs in Communication Sciences and Disorders | FY2025 $1.93M revenue verifies financial range",
-          "document_date": "FY2025",
+          "url": "https://www.capcsd.org/assets/pdf/February%2B2025%2BBOD%2BMeeting%2BMinutes",
+          "title": "Council of Academic Programs in Communication Sciences and Disorders | Board reviewed conference revenue and cost reduction, February 2025",
+          "document_date": "2025-02-09 to 2025-02-11",
           "publication_date_verified": false,
-          "source": "Official association page (monitored)",
+          "source": "Official association page (research snapshot)",
           "window_stage": "watch_only",
           "counterevidence": [],
           "event_cycles": []
         },
         {
-          "url": "https://www.capcsd.org/assets/pdf/February%2B2025%2BBOD%2BMeeting%2BMinutes",
-          "title": "Council of Academic Programs in Communication Sciences and Disorders | Board reviewed conference revenue and cost reduction, February 2025",
-          "document_date": "2025-02-09 to 2025-02-11",
+          "url": "https://projects.propublica.org/nonprofits/organizations/630784938",
+          "title": "Council of Academic Programs in Communication Sciences and Disorders | FY2025 $1.93M revenue verifies financial range",
+          "document_date": "FY2025",
           "publication_date_verified": false,
           "source": "Official association page (research snapshot)",
           "window_stage": "watch_only",
