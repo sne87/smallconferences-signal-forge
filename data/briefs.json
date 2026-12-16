@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:51:58+00:00",
+  "generated_at": "2026-12-16T06:39:57+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -357,8 +357,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "6b226b77476c0fbf3f03"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "association of local government auditors",
@@ -452,8 +451,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "8e352b139a100f994f6e"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "online news association",
