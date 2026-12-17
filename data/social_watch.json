@@ -1,12 +1,18 @@
 {
-  "generated_at": "2026-12-16T18:06:50+00:00",
+  "generated_at": "2026-12-17T00:20:31+00:00",
   "source": "public web-indexed social URLs only",
-  "social_queries_attempted": 6,
-  "indexed_social_urls_returned": 59,
+  "social_queries_attempted": 14,
+  "indexed_social_urls_returned": 134,
   "public_posts_retained": 0,
-  "rejected_social_index_hits": 59,
+  "rejected_social_index_hits": 134,
   "errors": [
-    "schedule-change (google): HTTPError: HTTP Error 429: Too Many Requests"
+    "host-city-search (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "expense-review (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "room-block-risk (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "f-and-b-minimum (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "conference-redesign (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "younger-members (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "declining-participation (google): HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "notices": [
     "Public posts may be omitted by search-engine indexes. No API login or private group access is used.",
@@ -14,5 +20,5 @@
     "A committee planning the conference program is different from selecting hotels or hiring a planner."
   ],
   "items": [],
-  "latest_external_reconciliation": "2026-12-16T06:39:03+00:00"
+  "latest_external_reconciliation": "2026-12-16T18:06:50+00:00"
 }
