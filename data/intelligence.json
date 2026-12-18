@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:23:53+00:00",
+  "generated_at": "2026-12-18T20:40:50+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -82,7 +82,10 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError",
+        "incumbent-planner: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -128,7 +131,10 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError",
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -147,7 +153,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -167,7 +174,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -213,7 +221,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -277,7 +287,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -421,7 +432,9 @@
         2026
       ],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -615,7 +628,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -681,7 +695,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -715,7 +731,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -932,8 +950,8 @@
           "date_warning": "Original source date and event date unverified."
         },
         {
-          "category": "event-history",
-          "query_year": 2026,
+          "category": "upcoming-event",
+          "query_year": 2027,
           "title": "Arts Consulting Group Seeking New Leader for the New England Museum Association - Hunt Scanlon Media",
           "summary": "Arts Consulting Group Seeking New Leader for the New England Museum Association Hunt Scanlon Media",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkdMd05UTUhITGxyTHJmSzFMejVJbm9Rc2R6Y0Q5LUhHODhqd3liNTVEdnBValdQdjd4NjNHcUowaFF2WmVCWEx0bktPMU5UOHlrRE9JT0ZXOXF4X3NWV1A1UFNwOTdTWXZCb0MyOWNwd09ReW5RMUd5VDlFOWFlQ3kxZlppcXAtWWxYeWQwVi1kb2Q0Tkdrc0V4Ty13WUdtNzNQcGwzNA?oc=5",
@@ -956,10 +974,9 @@
       ],
       "checks": [],
       "historical_years": [
-        2026,
         2025
       ],
-      "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
+      "next_step": "Identify and verify contract approver plus the actual hotel/planner purchasing decision date.",
       "errors": [],
       "status": "investigation-only"
     },
