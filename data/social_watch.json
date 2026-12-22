@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-22T16:58:17+00:00",
+  "generated_at": "2026-12-22T22:10:44+00:00",
   "source": "public web-indexed social URLs only",
-  "social_queries_attempted": 14,
-  "indexed_social_urls_returned": 137,
+  "social_queries_attempted": 6,
+  "indexed_social_urls_returned": 60,
   "public_posts_retained": 0,
-  "rejected_social_index_hits": 137,
-  "errors": [],
+  "rejected_social_index_hits": 60,
+  "errors": [
+    "contract-renewal (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "window-new-format (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "window-event-redesign (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "regional-attendee-feedback (google): HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "notices": [
     "Public posts may be omitted by search-engine indexes. No API login or private group access is used.",
     "Public post or commenter is not automatically an employee, buyer or event-planning decision maker.",
     "A committee planning the conference program is different from selecting hotels or hiring a planner."
   ],
   "items": [],
-  "latest_external_reconciliation": "2026-12-22T09:10:58+00:00"
+  "latest_external_reconciliation": "2026-12-22T16:58:17+00:00"
 }
