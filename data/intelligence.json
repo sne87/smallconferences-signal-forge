@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:42:49+00:00",
+  "generated_at": "2026-12-22T16:59:35+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -56,7 +56,20 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/710004515.json",
         "caveat": "Form 990 revenue is organization revenue, not conference spend."
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "decision-path",
+          "query_year": null,
+          "title": "Arkansas Education Association names interim executive director after Tracey-Ann Nelson resigns teacher leader role - Northwest Arkansas Democrat-Gazette",
+          "summary": "Arkansas Education Association names interim executive director after Tracey-Ann Nelson resigns teacher leader role Northwest Arkansas Democrat-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOG5kYVY2OTFWNVhQRWxBbW5JQVk3SWZPOFYwU2tKbFRFNG9LOFZIQWxEU0QwWDY4elhKWTNnLW42eFB2N3gwV193Zlp0Q2hBdXR5Q1EwQmdMTDhJM01UdWI3UFpsYm1TeUlIWUtJTnNzalRLWEdfSGxLZmNFM1FPdmlheE1rTE9uWE9UNTUtdTg?oc=5",
+          "index_date": "2022-03-31",
+          "clues": [
+            "decision-role"
+          ],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
@@ -421,7 +434,9 @@
         2026
       ],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -444,7 +459,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -511,7 +528,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -530,7 +549,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -704,6 +724,16 @@
         {
           "category": "upcoming-event",
           "query_year": 2027,
+          "title": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations - visitlakecharles.org",
+          "summary": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations visitlakecharles.org",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNam0zSWNiWEpPNlNyaHEzSEFtRzU2aDlWRmFDT3N3MFRPOUNPZXZDd0l2VnVycThVTXhycGpBZUsweEpSSGo4NW9mRHlwNUpoWWJFcjhtUTA0dFFpaG1yQlU4cmJ0aFdpU3dpVE1ic25GNWlhdTBTTlEtX0haa21uZ2U1T2hyNEx4dGhpeXJrVy00OThRblNTQzJWeWF1QnNrdjBTQzJFdXhINGpUdTBJalQ4Q2dCYzNtZ3h0Y0lldXFJa0E?oc=5",
+          "index_date": "2026-01-23",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        },
+        {
+          "category": "upcoming-event",
+          "query_year": 2027,
           "title": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board - www.visitlakecharles.org",
           "summary": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board www.visitlakecharles.org",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUl4OTh2VU1IR3J2X2pFZVA0eU5OY25YbWlWQWY3ZXM4enFTYkdEeTJYRXVWbWpfRG5CU2h1czVBam9wWG9BMTh0TnlERkVrYndXTzlleUVGVlpnalhhMldSc19SejJFRW90aHYyZExTTE1XZnp4cFRZaXdvdlBodF9jMXZHYmdEQjUxNG02ZG5Bb0VqUDhwcEZGbGRQZF9tMFlJdDVSYU1fSDQxdmtaRkI4SWRUM1BYN1c4?oc=5",
@@ -798,18 +828,7 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/743242650.json",
         "caveat": "Revenue found on exact name match, but confirm EIN against original organization website or filing."
       },
-      "sources": [
-        {
-          "category": "incumbent-planner",
-          "query_year": null,
-          "title": "Terri Bradshaw is new Kentucky Association for Economic Development president - The Lane Report",
-          "summary": "Terri Bradshaw is new Kentucky Association for Economic Development president The Lane Report",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHc1RE1xeXlmenNIWE1QemdORXBGRlV2NVhaQ0tud0dfSDZTWU11Rk9VUHZFblc3S3l2NU5sRXhfeUxldEk4aDh4SkJ2ZHpUZG96YlhmZkw5bmRzTlllU2FmNW03SjNBSGdBWkxCUVlqNURhb2J6Z3h4bzlBU1RWaGNuT3NaOUdmLVNhWHMzaDF6VjZhQm5mcU45U3Q1amh3bGFKWTJaZ0hjUkxFeFJIMlZJNm9taHRpV210YQ?oc=5",
-          "index_date": "2024-06-06",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -832,18 +851,7 @@
         "caveat": "Found 0 exact name-and-state matches on first search page. Verify correct legal entity and EIN manually.",
         "search_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Georgia%20Economic%20Developers%20Association&state%5Bid%5D=GA"
       },
-      "sources": [
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
-          "title": "Chafin named chair of Georgia Economic Developers Association - Bryan County News",
-          "summary": "Chafin named chair of Georgia Economic Developers Association Bryan County News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGU2MkpCLUZHaFV1YTRxTy12VGMwMXRnVkJjVVhWbnh6U2lHeUx6SWFaV05nWXlvQ1kxSUhaTFczb3R0QlJkQ19yQnRFQk1malFtQmtxaU5lcFM1VmQ1djVBZWtFa1JqNEdRcF9tSVVFb0tFMURKVWZYUnRIbE9mVEFFYWtKazNHOFFubnMyR0VrOXVuSTQ4d1lmTWViNDJ0SVV1TXBoR3pXbGdzbFNz?oc=5",
-          "index_date": "2018-06-05",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -887,18 +895,7 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/931174536.json",
         "caveat": "Form 990 revenue is organization revenue, not conference spend."
       },
-      "sources": [
-        {
-          "category": "decision-path",
-          "query_year": null,
-          "title": "Expanding Homeownership Opportunities in Oregon: How Housing Oregon and an NCRC Fellow Are Making an Impact - NCRC",
-          "summary": "Expanding Homeownership Opportunities in Oregon: How Housing Oregon and an NCRC Fellow Are Making an Impact NCRC",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTnF0RHFUM1c2ZDlLSUNNakJaeEFmWTlWbTBvTFFqSHU2dEtXSkc3Mmw2bHpLODUxcmExblNVWHFxT3ZhLVVjYWhnVFVsQVFWQllyTFlkQVRIUXFfQU5iVVQyT3ZpQnk2eDF3X3RSTzY5YXhGT19mZHYxdXBoeG1wQmYwaTRRdVh0dTlfb3AtMzFGMXBIekY1QXUwLUNscVVVdGdnRnNfVGttRVlsTXFtbElmai1xR2hOU3Nya3Izbk51SVIzSHFuSlc0djJlc05ZdXZr?oc=5",
-          "index_date": "2026-12-14",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
@@ -1079,7 +1076,10 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "venue-commitment: HTTPError",
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1156,7 +1156,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1175,7 +1177,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "early-decision: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -1220,7 +1223,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "decision-path: HTTPError"
+      ],
       "status": "investigation-only"
     }
   ]
