@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:28:27+00:00",
+  "generated_at": "2026-12-25T14:54:37+00:00",
   "purpose": "Auditable near-miss INDEXED RESULTS, not leads; automatically re-screened when discovery criteria change.",
   "historical_warning": "Before this feature, discarded indexed items were NOT stored. Replaying earlier misses requires running the public searches again.",
   "count": 350,
@@ -452,6 +452,36 @@
       "engine": "public-web-direct",
       "reason": "organizer_name_missing",
       "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "review_status": "unqualified_near_miss",
+      "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
+    },
+    {
+      "id": "e9bb67b7ff8e3fe75908",
+      "url": "https://www.ted.com/attend/conferences",
+      "title": "Conferences - TED",
+      "summary": "Every year, TED hosts conferences to bring together a group of expert thinkers and doers across a wide range of fields to help share new ideas. We’re joined by prominent academics, educators, researchers, philanthropists, environmentalists, scientists, technologists, artists, activists and more. If you’d like to come to a conference, you may need to apply to attend. We read every ...",
+      "source": "Public news index",
+      "published": "2026-12-25",
+      "query_id": "association-host-interest",
+      "engine": "web",
+      "reason": "organizer_name_missing",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "review_status": "unqualified_near_miss",
+      "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
+    },
+    {
+      "id": "d07cf5d27f538ce6b0f8",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYi16dlctbzNmV2RlTUV5UzdEdGVYV3dfZDhsaDBDT1l2WjItVFN3RmdtQ3YzSWhwb0xjRkVtV0NEaXF0NlNmME9ZaW9KQ1p4MmU4WGVxa2dveDJ5RW8yaFR4djRjOUpfLVExcGtPVnhMZ2VqQjJaMWFRdl8yU2JrY3M2Q1FmWThaWW54S3ZyWHA5bXdC?oc=5",
+      "title": "Registration Opens for 2026 US Equestrian Annual Meeting - US Equestrian",
+      "summary": "Registration Opens for 2026 US Equestrian Annual Meeting US Equestrian",
+      "source": "US Equestrian",
+      "published": "2025-11-13",
+      "query_id": "member-feedback",
+      "engine": "google",
+      "reason": "organizer_name_missing",
+      "first_seen": "2026-11-09",
       "last_seen": "2026-12-25",
       "review_status": "unqualified_near_miss",
       "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
@@ -2197,21 +2227,6 @@
       "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
     },
     {
-      "id": "e9bb67b7ff8e3fe75908",
-      "url": "https://www.ted.com/attend/conferences",
-      "title": "Conferences - TED",
-      "summary": "Every year, TED hosts conferences to bring together a group of expert thinkers and doers across a wide range of fields to help share new ideas. We’re joined by prominent academics, educators, researchers, philanthropists, environmentalists, scientists, technologists, artists, activists and more. If you’d like to come to a conference, you may need to apply to attend. We read every ...",
-      "source": "Public news index",
-      "published": "2026-12-22",
-      "query_id": "association-host-interest",
-      "engine": "web",
-      "reason": "organizer_name_missing",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "review_status": "unqualified_near_miss",
-      "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
-    },
-    {
       "id": "e2dbd4644b6b47c4480e",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTdXM0SWlPMl9rbmxKQjNWU3pPVVNXN2hvUnFzYk82a3M5ckNXS3ItWUlVeWpkSTd4aElCUGVQNEw1bjl1emV5OTlNQ3JvUEgzcTdKWDk1bUNiLTEzZ2c?oc=5",
       "title": "2018 Annual Conference - Committee of 100",
@@ -2822,21 +2837,6 @@
       "engine": "google",
       "reason": "organizer_name_missing",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-22",
-      "review_status": "unqualified_near_miss",
-      "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
-    },
-    {
-      "id": "d07cf5d27f538ce6b0f8",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYi16dlctbzNmV2RlTUV5UzdEdGVYV3dfZDhsaDBDT1l2WjItVFN3RmdtQ3YzSWhwb0xjRkVtV0NEaXF0NlNmME9ZaW9KQ1p4MmU4WGVxa2dveDJ5RW8yaFR4djRjOUpfLVExcGtPVnhMZ2VqQjJaMWFRdl8yU2JrY3M2Q1FmWThaWW54S3ZyWHA5bXdC?oc=5",
-      "title": "Registration Opens for 2026 US Equestrian Annual Meeting - US Equestrian",
-      "summary": "Registration Opens for 2026 US Equestrian Annual Meeting US Equestrian",
-      "source": "US Equestrian",
-      "published": "2025-11-13",
-      "query_id": "member-feedback",
-      "engine": "google",
-      "reason": "organizer_name_missing",
-      "first_seen": "2026-11-09",
       "last_seen": "2026-12-22",
       "review_status": "unqualified_near_miss",
       "caution": "Public-index snippet only. No venue availability, buying intent or buyer fit established."
