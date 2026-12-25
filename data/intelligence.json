@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:59:35+00:00",
+  "generated_at": "2026-12-25T20:40:56+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -38,7 +38,11 @@
         2025
       ],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "upcoming-event: HTTPError",
+        "incumbent-planner: HTTPError",
+        "decision-path: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -56,24 +60,13 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/710004515.json",
         "caveat": "Form 990 revenue is organization revenue, not conference spend."
       },
-      "sources": [
-        {
-          "category": "decision-path",
-          "query_year": null,
-          "title": "Arkansas Education Association names interim executive director after Tracey-Ann Nelson resigns teacher leader role - Northwest Arkansas Democrat-Gazette",
-          "summary": "Arkansas Education Association names interim executive director after Tracey-Ann Nelson resigns teacher leader role Northwest Arkansas Democrat-Gazette",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOG5kYVY2OTFWNVhQRWxBbW5JQVk3SWZPOFYwU2tKbFRFNG9LOFZIQWxEU0QwWDY4elhKWTNnLW42eFB2N3gwV193Zlp0Q2hBdXR5Q1EwQmdMTDhJM01UdWI3UFpsYm1TeUlIWUtJTnNzalRLWEdfSGxLZmNFM1FPdmlheE1rTE9uWE9UNTUtdTg?oc=5",
-          "index_date": "2022-03-31",
-          "clues": [
-            "decision-role"
-          ],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "venue-commitment: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -95,7 +88,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "incumbent-planner: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -371,7 +366,18 @@
         "fit": "unknown",
         "caveat": "Public financial API unavailable; do not infer revenue."
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "upcoming-event",
+          "query_year": 2027,
+          "title": "Rapides Parish Library staff honored at Louisiana Library Association - KALB | News Channel 5",
+          "summary": "Rapides Parish Library staff honored at Louisiana Library Association KALB | News Channel 5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWl84OWljSWROeFNiMm5pQ3EtcTdPZ3M1a0l3WWhQS0tya2ZMUzQtU0pTS0tBNUFKOURvdUM1cjZ1ZmtHMEUwQ0I5bGhmY0JFRXp2SHN1NXNCb0VOYXNCYXJJZEY1YnhDeWNrQzhNTEN6eC1LMFNtbnBkQXdvbTN2QjJNMEV2VVgtQUVxYXBwcTFfNWloeXJPNEJPbVJfN2V00gG0AUFVX3lxTE1TOWtPMkFiekg0VU92UW9tdDlITTFuS2tWTW1ZREhvR3Zfdmw2aFo3V2JlMjdJdXp6ZEVaTlR4M1RETVJJMFhodEdJUnlTaWFNNVlNRWxRQzdGdWRpcjRjM3A2MzVTMHZUdmF6Y0lSUGEyLVVfVk1ySHpUWmEzQjdYd1M4bnlFeHdac2ZSRTZsdjVQRzdrTFhGRWktWnNGeFdvZko0Y1psUWZoUTgyanJ4ejItNg?oc=5",
+          "index_date": "2025-03-25",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -434,9 +440,7 @@
         2026
       ],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [
-        "event-history: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -459,9 +463,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [
-        "upcoming-event: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -528,9 +530,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [
-        "early-decision: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -549,8 +549,7 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found",
-        "upcoming-event: HTTPError"
+        "ProPublica: HTTP Error 404: Not Found"
       ],
       "status": "investigation-only"
     },
@@ -724,20 +723,20 @@
         {
           "category": "upcoming-event",
           "query_year": 2027,
-          "title": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations - visitlakecharles.org",
-          "summary": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations visitlakecharles.org",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNam0zSWNiWEpPNlNyaHEzSEFtRzU2aDlWRmFDT3N3MFRPOUNPZXZDd0l2VnVycThVTXhycGpBZUsweEpSSGo4NW9mRHlwNUpoWWJFcjhtUTA0dFFpaG1yQlU4cmJ0aFdpU3dpVE1ic25GNWlhdTBTTlEtX0haa21uZ2U1T2hyNEx4dGhpeXJrVy00OThRblNTQzJWeWF1QnNrdjBTQzJFdXhINGpUdTBJalQ4Q2dCYzNtZ3h0Y0lldXFJa0E?oc=5",
-          "index_date": "2026-01-23",
+          "title": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board - www.visitlakecharles.org",
+          "summary": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board www.visitlakecharles.org",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUl4OTh2VU1IR3J2X2pFZVA0eU5OY25YbWlWQWY3ZXM4enFTYkdEeTJYRXVWbWpfRG5CU2h1czVBam9wWG9BMTh0TnlERkVrYndXTzlleUVGVlpnalhhMldSc19SejJFRW90aHYyZExTTE1XZnp4cFRZaXdvdlBodF9jMXZHYmdEQjUxNG02ZG5Bb0VqUDhwcEZGbGRQZF9tMFlJdDVSYU1fSDQxdmtaRkI4SWRUM1BYN1c4?oc=5",
+          "index_date": "2026-02-04",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
         {
           "category": "upcoming-event",
           "query_year": 2027,
-          "title": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board - www.visitlakecharles.org",
-          "summary": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board www.visitlakecharles.org",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUl4OTh2VU1IR3J2X2pFZVA0eU5OY25YbWlWQWY3ZXM4enFTYkdEeTJYRXVWbWpfRG5CU2h1czVBam9wWG9BMTh0TnlERkVrYndXTzlleUVGVlpnalhhMldSc19SejJFRW90aHYyZExTTE1XZnp4cFRZaXdvdlBodF9jMXZHYmdEQjUxNG02ZG5Bb0VqUDhwcEZGbGRQZF9tMFlJdDVSYU1fSDQxdmtaRkI4SWRUM1BYN1c4?oc=5",
-          "index_date": "2026-02-04",
+          "title": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations - visitlakecharles.org",
+          "summary": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations visitlakecharles.org",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNam0zSWNiWEpPNlNyaHEzSEFtRzU2aDlWRmFDT3N3MFRPOUNPZXZDd0l2VnVycThVTXhycGpBZUsweEpSSGo4NW9mRHlwNUpoWWJFcjhtUTA0dFFpaG1yQlU4cmJ0aFdpU3dpVE1ic25GNWlhdTBTTlEtX0haa21uZ2U1T2hyNEx4dGhpeXJrVy00OThRblNTQzJWeWF1QnNrdjBTQzJFdXhINGpUdTBJalQ4Q2dCYzNtZ3h0Y0lldXFJa0E?oc=5",
+          "index_date": "2026-01-23",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         }
@@ -921,16 +920,6 @@
         {
           "category": "event-history",
           "query_year": 2025,
-          "title": "Arts Consulting Group Recruits New Leader for the New England Museum Association - Hunt Scanlon Media",
-          "summary": "Arts Consulting Group Recruits New Leader for the New England Museum Association Hunt Scanlon Media",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMUt5VndIZzd3OEpkZXNQR1ZUNlpnY1RydkJLUmlvbTJiaTBrdE5tTTN3dFp1SlQ4WUhZZnh6blZXMHM0clFxZHBvUkhlMjlDaGUtZkpHUWkxb1NyT3A5d3V3UGF4bkxFRjdMd0dJX2VROVNrZ0ctVkd2LW9SZWtIYkZXaFU1X053NXdhOE5tRHRBdV9YMXJOMkM5bDBJSWI2VTA3X0Q1aDA?oc=5",
-          "index_date": "2023-10-24",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
           "title": "Arts Consulting Group Seeking New Leader for the New England Museum Association - Hunt Scanlon Media",
           "summary": "Arts Consulting Group Seeking New Leader for the New England Museum Association Hunt Scanlon Media",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkdMd05UTUhITGxyTHJmSzFMejVJbm9Rc2R6Y0Q5LUhHODhqd3liNTVEdnBValdQdjd4NjNHcUowaFF2WmVCWEx0bktPMU5UOHlrRE9JT0ZXOXF4X3NWV1A1UFNwOTdTWXZCb0MyOWNwd09ReW5RMUd5VDlFOWFlQ3kxZlppcXAtWWxYeWQwVi1kb2Q0Tkdrc0V4Ty13WUdtNzNQcGwzNA?oc=5",
@@ -955,7 +944,7 @@
       "historical_years": [
         2025
       ],
-      "next_step": "Identify and verify contract approver plus the actual hotel/planner purchasing decision date.",
+      "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
       "errors": [],
       "status": "investigation-only"
     },
@@ -988,6 +977,16 @@
         {
           "category": "event-history",
           "query_year": 2025,
+          "title": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference - Clarksville Now",
+          "summary": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference Clarksville Now",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFliZml6bXFmNGVmMUY0LVI1ZDZMSi03bjlTbDl0WXlFZ2VZdEc4WTZmdmZ1OTl2VmZUb3YzZG1ubXItdDZFdlZTLW9LWjdOYXB3VnlhYXhZWENBaFlmRDFnMGRDQkRiNVV1bUo3Ui1xX3pjRUs0VEpuVk5EZGdnZ3ZIMmFkS3RIY2I4Y0daS2JEVUlITWxPa3lqTHFtaDJXdnlSQ0FPXzF0ZkQ2NTBRbktCNGpXMlltWUtqUkdFeGs?oc=5",
+          "index_date": "2026-09-26",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        },
+        {
+          "category": "event-history",
+          "query_year": 2026,
           "title": "Customs House Museum receives Southeastern Museums Conference awards - Clarksville Now",
           "summary": "Customs House Museum receives Southeastern Museums Conference awards Clarksville Now",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTlCWmtBbU9WX1c5Vi1tTWRCUjNjSkZrV0Y1YzJyWVkyWEZNWFV2Y0JfN1VyVi05NHNETjlnckpraWJzYUh1NG1CdjJUazFXc2ZRUXpnY2FKUE15NGhLOUFTZDRSSlRraWUtTGQ1WjE0S19BVjh0dy1UdTV0T1VSWFI2bHh4MlZUU0RfVC1uVGlvRjg4Mmw2ZWUtM29DRnpmeUxYdw?oc=5",
@@ -1018,6 +1017,7 @@
       ],
       "checks": [],
       "historical_years": [
+        2026,
         2025
       ],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
@@ -1076,10 +1076,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "venue-commitment: HTTPError",
-        "early-decision: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1156,9 +1153,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "event-history: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -1177,8 +1172,7 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found",
-        "early-decision: HTTPError"
+        "ProPublica: HTTP Error 404: Not Found"
       ],
       "status": "investigation-only"
     },
@@ -1223,9 +1217,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "decision-path: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     }
   ]
