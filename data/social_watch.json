@@ -1,16 +1,29 @@
 {
-  "generated_at": "2026-12-26T23:46:54+00:00",
+  "generated_at": "2026-12-27T06:01:27+00:00",
   "source": "public web-indexed social URLs only",
   "social_queries_attempted": 6,
-  "indexed_social_urls_returned": 56,
+  "indexed_social_urls_returned": 54,
   "public_posts_retained": 0,
-  "rejected_social_index_hits": 56,
-  "errors": [],
+  "rejected_social_index_hits": 54,
+  "errors": [
+    "site-selection (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "conference-budget (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "association-site-options (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "association-committee-minutes (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "association-host-interest (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "board-scheduled-location (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "venue-comparison-board (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "conference-contract-renewal (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "window-host-2028 (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "window-site-2029 (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "window-venue-options (google): HTTPError: HTTP Error 429: Too Many Requests",
+    "window-new-format (google): HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "notices": [
     "Public posts may be omitted by search-engine indexes. No API login or private group access is used.",
     "Public post or commenter is not automatically an employee, buyer or event-planning decision maker.",
     "A committee planning the conference program is different from selecting hotels or hiring a planner."
   ],
   "items": [],
-  "latest_external_reconciliation": "2026-12-26T19:28:55+00:00"
+  "latest_external_reconciliation": "2026-12-26T23:46:54+00:00"
 }
