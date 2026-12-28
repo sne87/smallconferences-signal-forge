@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:59:14.486989+00:00",
+  "generated_at": "2026-12-28T02:57:51.267763+00:00",
   "source": "Signal Forge indexed public sources and free ProPublica Nonprofit Explorer API",
   "qualified_count": 0,
   "packets": [
@@ -492,6 +492,86 @@
         "Filing entity name differs from discovery organizer"
       ],
       "research_priority": 35,
+      "one_next_step": "Confirm the exact event-year venue/planner decision and authority in dated organizer minutes",
+      "limitations": "Indexed evidence and EIN name searches are research clues, not independent proof of a current unawarded contract, conference spend, decision authority, or paid advisor fit."
+    },
+    {
+      "key": "nonprofit association of oregon",
+      "name": "Nonprofit Association of Oregon",
+      "suggested_research_bucket": "conflict-check",
+      "qualified": false,
+      "event_years": [
+        {
+          "year": 2027,
+          "commitment_status": "unknown; source check required",
+          "decision_status": "unknown; source check required"
+        }
+      ],
+      "financial_research": {
+        "status": "exact_name_match",
+        "revenue_status": "filing_found_exact_name",
+        "candidates": [],
+        "known_ein_source": "https://projects.propublica.org/nonprofits/api/v2/organizations/930685385.json",
+        "ein": "930685385",
+        "legal_name": "Nonprofit Association Of Oregon",
+        "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/930685385.json",
+        "annual_revenue": 2287021,
+        "fiscal_year": 2023
+      },
+      "evidence": [
+        {
+          "url": "https://nonprofitoregon.org/conference-notification-form/",
+          "title": "Nonprofit Association of Oregon | Attendee-input process for recurring conferences",
+          "document_date": null,
+          "publication_date_verified": false,
+          "source": "Official association page (monitored)",
+          "window_stage": "watch_only",
+          "counterevidence": [],
+          "event_cycles": []
+        },
+        {
+          "url": "https://nonprofitoregon.org/events-trainings/speaking-opportunities/",
+          "title": "Nonprofit Association of Oregon | 2027 conference cycle and program decision milestones",
+          "document_date": null,
+          "publication_date_verified": false,
+          "source": "Official association page (monitored)",
+          "window_stage": "host_bid_in_progress",
+          "counterevidence": [],
+          "event_cycles": [
+            {
+              "year": 2027,
+              "stage": "host_bid_in_progress",
+              "excerpt": "R | April 12–13, 2027 | No longer accepting proposals Eastern Oregon Nonprofit Conference – Location TBD | Spring 2027 | We will review proposals in early 2027 Nonprofit Impact Conference – Portland, OR | Fall 2027 | We will begin accepting proposals in spring 2027 Did you recently submit a proposal to present at an upcoming conference? Proposals a",
+              "same_year_commitment": false,
+              "multi_year_ambiguity": false
+            }
+          ]
+        }
+      ],
+      "evidence_checks": {
+        "legal_entity_verified": "unknown",
+        "revenue_verified": "unknown",
+        "recurring_event_verified": "unknown",
+        "scope_verified": "unknown",
+        "decision_owner_verified": "unknown",
+        "decision_ahead_verified": "unknown",
+        "incumbent_checked": "unknown",
+        "external_advisor_path_verified": "unknown"
+      },
+      "unresolved_checks": [
+        "legal_entity_verified",
+        "revenue_verified",
+        "recurring_event_verified",
+        "scope_verified",
+        "decision_owner_verified",
+        "decision_ahead_verified",
+        "incumbent_checked",
+        "external_advisor_path_verified"
+      ],
+      "counterevidence": [
+        "Active host/venue procurement indexed; resolve specific event year"
+      ],
+      "research_priority": 30,
       "one_next_step": "Confirm the exact event-year venue/planner decision and authority in dated organizer minutes",
       "limitations": "Indexed evidence and EIN name searches are research clues, not independent proof of a current unawarded contract, conference spend, decision authority, or paid advisor fit."
     },
@@ -1112,84 +1192,6 @@
           "window_stage": "watch_only",
           "counterevidence": [],
           "event_cycles": []
-        }
-      ],
-      "evidence_checks": {
-        "legal_entity_verified": "unknown",
-        "revenue_verified": "unknown",
-        "recurring_event_verified": "unknown",
-        "scope_verified": "unknown",
-        "decision_owner_verified": "unknown",
-        "decision_ahead_verified": "unknown",
-        "incumbent_checked": "unknown",
-        "external_advisor_path_verified": "unknown"
-      },
-      "unresolved_checks": [
-        "legal_entity_verified",
-        "revenue_verified",
-        "recurring_event_verified",
-        "scope_verified",
-        "decision_owner_verified",
-        "decision_ahead_verified",
-        "incumbent_checked",
-        "external_advisor_path_verified"
-      ],
-      "counterevidence": [],
-      "research_priority": 10,
-      "one_next_step": "Confirm the exact event-year venue/planner decision and authority in dated organizer minutes",
-      "limitations": "Indexed evidence and EIN name searches are research clues, not independent proof of a current unawarded contract, conference spend, decision authority, or paid advisor fit."
-    },
-    {
-      "key": "nonprofit association of oregon",
-      "name": "Nonprofit Association of Oregon",
-      "suggested_research_bucket": "early-watch",
-      "qualified": false,
-      "event_years": [
-        {
-          "year": 2027,
-          "commitment_status": "unknown; source check required",
-          "decision_status": "unknown; source check required"
-        }
-      ],
-      "financial_research": {
-        "status": "exact_name_match",
-        "revenue_status": "filing_found_exact_name",
-        "candidates": [],
-        "known_ein_source": "https://projects.propublica.org/nonprofits/api/v2/organizations/930685385.json",
-        "ein": "930685385",
-        "legal_name": "Nonprofit Association Of Oregon",
-        "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/930685385.json",
-        "annual_revenue": 2287021,
-        "fiscal_year": 2023
-      },
-      "evidence": [
-        {
-          "url": "https://nonprofitoregon.org/conference-notification-form/",
-          "title": "Nonprofit Association of Oregon | Attendee-input process for recurring conferences",
-          "document_date": null,
-          "publication_date_verified": false,
-          "source": "Official association page (monitored)",
-          "window_stage": "watch_only",
-          "counterevidence": [],
-          "event_cycles": []
-        },
-        {
-          "url": "https://nonprofitoregon.org/events-trainings/speaking-opportunities/",
-          "title": "Nonprofit Association of Oregon | 2027 conference cycle and program decision milestones",
-          "document_date": null,
-          "publication_date_verified": false,
-          "source": "Official association page (research snapshot)",
-          "window_stage": "watch_only",
-          "counterevidence": [],
-          "event_cycles": [
-            {
-              "year": 2027,
-              "stage": "watch_only",
-              "excerpt": "NAO lists the fall 2027 Nonprofit Impact Conference and other 2027 programs; posted proposal windows concern speakers and session content, not venue sourcing.",
-              "same_year_commitment": false,
-              "multi_year_ambiguity": false
-            }
-          ]
         }
       ],
       "evidence_checks": {
