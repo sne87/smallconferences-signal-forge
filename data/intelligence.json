@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:40:56+00:00",
+  "generated_at": "2026-12-29T04:44:24+00:00",
   "version": "3.0",
   "scope": "Public target-only pre-RFP due diligence. Not confirmed opportunities, contract status, or decision dates.",
   "data_privacy": "Watchlist and output reside in public repository if deployed with GitHub Pages. Do not include private notes.",
@@ -38,11 +38,7 @@
         2025
       ],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "upcoming-event: HTTPError",
-        "incumbent-planner: HTTPError",
-        "decision-path: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -64,9 +60,7 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "venue-commitment: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -84,13 +78,22 @@
         "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/930685385.json",
         "caveat": "Form 990 revenue is organization revenue, not conference spend."
       },
-      "sources": [],
+      "sources": [
+        {
+          "category": "decision-path",
+          "query_year": null,
+          "title": "Pacific, Nonprofit Association of Oregon Partner to Grow Nonprofit Capacity - Pacific University",
+          "summary": "Pacific, Nonprofit Association of Oregon Partner to Grow Nonprofit Capacity Pacific University",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1JVQ2R3UHFOR2puQXk5R28wcUxXbnU2U185Z1ZyQXdlbXZYcFRRbmZPb0xtWHYtdlNldDVLZW1oemd0ZDNPMWtvc1JqbVZOaXhtQ29mMGVJdV9wUWU0bE9ESUtzZGkwVE9UaS1VZTZQT0tPaW90RzZpNlZfZmNKQ0ZKamJ0MmxodFVmeFN4U0x2R3VFZTNleG9lTjhGbU14RjVHVg?oc=5",
+          "index_date": "2022-10-17",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        }
+      ],
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [
-        "incumbent-planner: HTTPError"
-      ],
+      "errors": [],
       "status": "investigation-only"
     },
     {
@@ -366,18 +369,7 @@
         "fit": "unknown",
         "caveat": "Public financial API unavailable; do not infer revenue."
       },
-      "sources": [
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
-          "title": "Rapides Parish Library staff honored at Louisiana Library Association - KALB | News Channel 5",
-          "summary": "Rapides Parish Library staff honored at Louisiana Library Association KALB | News Channel 5",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWl84OWljSWROeFNiMm5pQ3EtcTdPZ3M1a0l3WWhQS0tya2ZMUzQtU0pTS0tBNUFKOURvdUM1cjZ1ZmtHMEUwQ0I5bGhmY0JFRXp2SHN1NXNCb0VOYXNCYXJJZEY1YnhDeWNrQzhNTEN6eC1LMFNtbnBkQXdvbTN2QjJNMEV2VVgtQUVxYXBwcTFfNWloeXJPNEJPbVJfN2V00gG0AUFVX3lxTE1TOWtPMkFiekg0VU92UW9tdDlITTFuS2tWTW1ZREhvR3Zfdmw2aFo3V2JlMjdJdXp6ZEVaTlR4M1RETVJJMFhodEdJUnlTaWFNNVlNRWxRQzdGdWRpcjRjM3A2MzVTMHZUdmF6Y0lSUGEyLVVfVk1ySHpUWmEzQjdYd1M4bnlFeHdac2ZSRTZsdjVQRzdrTFhGRWktWnNGeFdvZko0Y1psUWZoUTgyanJ4ejItNg?oc=5",
-          "index_date": "2025-03-25",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        }
-      ],
+      "sources": [],
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
@@ -427,8 +419,8 @@
         {
           "category": "event-history",
           "query_year": 2026,
-          "title": "Cempa Community Care's Shannon Burger Wins Executive Leadership Award From The Tennessee Primary Care Association - Chattanoogan.com Breaking News",
-          "summary": "Cempa Community Care's Shannon Burger Wins Executive Leadership Award From The Tennessee Primary Care Association Chattanoogan.com Breaking News",
+          "title": "Cempa Community Care's Shannon Burger Wins Executive Leadership Award From The Tennessee Primary Care Association - Breaking News - Chattanoogan.com",
+          "summary": "Cempa Community Care's Shannon Burger Wins Executive Leadership Award From The Tennessee Primary Care Association Breaking News - Chattanoogan.com",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1JMUVhPTkZxaHplSTZCSzhmVXVuRy14WGt1T2JkLVdsUEhqdTJmOXNwTm14RXZjdmhMdy1DQzBtUmJST0pET2FUTzhiaVJkc1ktR215a0pkcWZfVEFZUE9EWjdWRzZxQk5scERQWl9zRlRkTDZkQm1mUWM3bGhsN3lEZTEzaTRwWFFzNURxNUJDY2c?oc=5",
           "index_date": "2023-10-12",
           "clues": [],
@@ -549,7 +541,8 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -727,16 +720,6 @@
           "summary": "Timothy Bush Elected as Secretary of Louisiana Travel Association Board www.visitlakecharles.org",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUl4OTh2VU1IR3J2X2pFZVA0eU5OY25YbWlWQWY3ZXM4enFTYkdEeTJYRXVWbWpfRG5CU2h1czVBam9wWG9BMTh0TnlERkVrYndXTzlleUVGVlpnalhhMldSc19SejJFRW90aHYyZExTTE1XZnp4cFRZaXdvdlBodF9jMXZHYmdEQjUxNG02ZG5Bb0VqUDhwcEZGbGRQZF9tMFlJdDVSYU1fSDQxdmtaRkI4SWRUM1BYN1c4?oc=5",
           "index_date": "2026-02-04",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "upcoming-event",
-          "query_year": 2027,
-          "title": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations - visitlakecharles.org",
-          "summary": "Visit Lake Charles Celebrates Louisiana Travel Association Awards, Graduations visitlakecharles.org",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNam0zSWNiWEpPNlNyaHEzSEFtRzU2aDlWRmFDT3N3MFRPOUNPZXZDd0l2VnVycThVTXhycGpBZUsweEpSSGo4NW9mRHlwNUpoWWJFcjhtUTA0dFFpaG1yQlU4cmJ0aFdpU3dpVE1ic25GNWlhdTBTTlEtX0haa21uZ2U1T2hyNEx4dGhpeXJrVy00OThRblNTQzJWeWF1QnNrdjBTQzJFdXhINGpUdTBJalQ4Q2dCYzNtZ3h0Y0lldXFJa0E?oc=5",
-          "index_date": "2026-01-23",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         }
@@ -967,30 +950,20 @@
         {
           "category": "event-history",
           "query_year": 2025,
-          "title": "The Museum of History and Holocaust Education Receives a Southeastern Museums Conference Exhibition Award - Kennesaw State University",
-          "summary": "The Museum of History and Holocaust Education Receives a Southeastern Museums Conference Exhibition Award Kennesaw State University",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmw3Vm5DaGdlY3hVMVVmUjNQRlcxRkxHQ0U4UlIybXdPRHZGMUk1REVZYVlnOXBDVlFkRXJQZUtSb1BUZmFfcGVaRElKVlBxd0I4MTByQ09ER3Z5WkJCbUZ5cTdZd25iZ3c4QTE4aDdpd0gxSjFZOUVNeWdrVjY0Q3lwa2VsTHhwVGdaXzMwWnJ3X0tkdkVJQkx2WU1BTGRvdkpXaFZCbTVRQW8?oc=5",
-          "index_date": "2025-10-08",
-          "clues": [],
-          "date_warning": "Original source date and event date unverified."
-        },
-        {
-          "category": "event-history",
-          "query_year": 2025,
-          "title": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference - Clarksville Now",
-          "summary": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference Clarksville Now",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFliZml6bXFmNGVmMUY0LVI1ZDZMSi03bjlTbDl0WXlFZ2VZdEc4WTZmdmZ1OTl2VmZUb3YzZG1ubXItdDZFdlZTLW9LWjdOYXB3VnlhYXhZWENBaFlmRDFnMGRDQkRiNVV1bUo3Ui1xX3pjRUs0VEpuVk5EZGdnZ3ZIMmFkS3RIY2I4Y0daS2JEVUlITWxPa3lqTHFtaDJXdnlSQ0FPXzF0ZkQ2NTBRbktCNGpXMlltWUtqUkdFeGs?oc=5",
-          "index_date": "2026-09-26",
+          "title": "Customs House Museum receives Southeastern Museums Conference awards - Clarksville Now",
+          "summary": "Customs House Museum receives Southeastern Museums Conference awards Clarksville Now",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTlCWmtBbU9WX1c5Vi1tTWRCUjNjSkZrV0Y1YzJyWVkyWEZNWFV2Y0JfN1VyVi05NHNETjlnckpraWJzYUh1NG1CdjJUazFXc2ZRUXpnY2FKUE15NGhLOUFTZDRSSlRraWUtTGQ1WjE0S19BVjh0dy1UdTV0T1VSWFI2bHh4MlZUU0RfVC1uVGlvRjg4Mmw2ZWUtM29DRnpmeUxYdw?oc=5",
+          "index_date": "2026-09-16",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
         {
           "category": "event-history",
           "query_year": 2026,
-          "title": "Customs House Museum receives Southeastern Museums Conference awards - Clarksville Now",
-          "summary": "Customs House Museum receives Southeastern Museums Conference awards Clarksville Now",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTlCWmtBbU9WX1c5Vi1tTWRCUjNjSkZrV0Y1YzJyWVkyWEZNWFV2Y0JfN1VyVi05NHNETjlnckpraWJzYUh1NG1CdjJUazFXc2ZRUXpnY2FKUE15NGhLOUFTZDRSSlRraWUtTGQ1WjE0S19BVjh0dy1UdTV0T1VSWFI2bHh4MlZUU0RfVC1uVGlvRjg4Mmw2ZWUtM29DRnpmeUxYdw?oc=5",
-          "index_date": "2026-09-16",
+          "title": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference - Clarksville Now",
+          "summary": "Dewalds receive distinguished contributor award from 2026 Southeastern Museums Conference Clarksville Now",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFliZml6bXFmNGVmMUY0LVI1ZDZMSi03bjlTbDl0WXlFZ2VZdEc4WTZmdmZ1OTl2VmZUb3YzZG1ubXItdDZFdlZTLW9LWjdOYXB3VnlhYXhZWENBaFlmRDFnMGRDQkRiNVV1bUo3Ui1xX3pjRUs0VEpuVk5EZGdnZ3ZIMmFkS3RIY2I4Y0daS2JEVUlITWxPa3lqTHFtaDJXdnlSQ0FPXzF0ZkQ2NTBRbktCNGpXMlltWUtqUkdFeGs?oc=5",
+          "index_date": "2026-09-26",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         },
@@ -1047,6 +1020,16 @@
           "summary": "Association of African American Museums Names Vedet Coleman-Robinson President and CEO Black Art In America™ Gallery & Gardens",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWlNX0FxNmpzWlgya1o0SDk4emt4T0dsLTJvQ3F5MVZOTmQ2anBkT2MzMWVLS24ya2h5bEV5Mmpmb3VWU2JEZjEyM3hEMXhmc3ZfT3FGT0xMd0FuWUp2NjdwRHQzWklZZlowVHFzT2loN3FveUdXZU0wNjRReHZBNnZBZjI3ejdpMHAxOXBEaGpJTVVCcHdRWXVaY3JIelZmMnREejdJRXJtdFFyR1VYemJ0UkJmdFVoYkR3SEIzZTJzWGJTSHNTeTdpOA?oc=5",
           "index_date": "2024-03-26",
+          "clues": [],
+          "date_warning": "Original source date and event date unverified."
+        },
+        {
+          "category": "decision-path",
+          "query_year": null,
+          "title": "Association of African American Museums and the Howard University School of Business Establish a New Advanced Executive Training Partnership - The Dig at Howard University",
+          "summary": "Association of African American Museums and the Howard University School of Business Establish a New Advanced Executive Training Partnership The Dig at Howard University",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVZYaTFsdWotdW5sZVhTdlFtbEY1Q0pRQWg1R1lJczgzQUlvQ2F3TWNCUGZlRXFjU1ZWbXBJei1aSDZWTFY3eEsyQW05cm9GTzVvRXlTYThtNHpYamt0azRFNFQ4TU1oaGxHWUp3VUFZdzRicFRLYjRuaF9ZLU85WTNoUGUyTUZfdU5VS1pjaGNnVUZjMENicW9UUTFBSDg0YzAwaV94M2RVWnQ3RjhqZXVQUTl3WDRMTFlRWWVIQy1DaHhEcmdvYlBLOWJLQi16?oc=5",
+          "index_date": "2022-04-21",
           "clues": [],
           "date_warning": "Original source date and event date unverified."
         }
@@ -1172,7 +1155,9 @@
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
       "errors": [
-        "ProPublica: HTTP Error 404: Not Found"
+        "ProPublica: HTTP Error 404: Not Found",
+        "upcoming-event: HTTPError",
+        "upcoming-event: HTTPError"
       ],
       "status": "investigation-only"
     },
@@ -1195,7 +1180,9 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Verify EIN and latest Form 990 identity before treating revenue as screened.",
-      "errors": [],
+      "errors": [
+        "early-decision: HTTPError"
+      ],
       "status": "investigation-only"
     },
     {
@@ -1217,7 +1204,10 @@
       "checks": [],
       "historical_years": [],
       "next_step": "Confirm at least two past conference cycles and exact future event from organizer pages.",
-      "errors": [],
+      "errors": [
+        "event-history: HTTPError",
+        "upcoming-event: HTTPError"
+      ],
       "status": "investigation-only"
     }
   ]

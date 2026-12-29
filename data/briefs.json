@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:44:12+00:00",
+  "generated_at": "2026-12-29T04:46:11+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -993,8 +993,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "d9ea70153a4f10fee3f3"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "international neuroethics society",
