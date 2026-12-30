@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:21:49+00:00",
+  "generated_at": "2026-12-30T01:59:12+00:00",
   "version": "1.0",
   "ai_configured": false,
   "ai_calls_this_run": 0,
@@ -266,8 +266,7 @@
         "Identify decision owner, fee-paid outside-advisor openness and decision deadline"
       ],
       "qualified": false,
-      "caution": "Source-index clues are not proof of an open contract or an external advisor need.",
-      "ai_source_fingerprint": "eeff768da3e0b60989d1"
+      "caution": "Source-index clues are not proof of an open contract or an external advisor need."
     },
     {
       "key": "council of academic programs in communication sciences and disorders",
